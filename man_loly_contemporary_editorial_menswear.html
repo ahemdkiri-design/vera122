@@ -1,0 +1,1458 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAN LOLY — Autumn / Winter 2026 Contemporary Menswear</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Inter (Clean Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        alabaster: '#FAF9F6',
+                        ivory: '#F3F1EC',
+                        charcoal: '#121212',
+                        stone: '#737373',
+                        hairline: '#E5E2DC',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-alabaster text-charcoal font-sans antialiased selection:bg-charcoal selection:text-alabaster overflow-x-hidden">
+
+    <!-- Top Editorial Announcement Bar -->
+    <div class="bg-charcoal text-alabaster text-[11px] uppercase tracking-[0.22em] py-2.5 px-4 text-center font-medium">
+        Complimentary Express Shipping on Orders Over $250 &mdash; Autumn/Winter 2026 Menswear
+    </div>
+
+    <!-- Sticky Minimal Navigation Header -->
+    <header class="sticky top-0 z-40 bg-alabaster/95 backdrop-blur-md border-b border-hairline transition-all">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-12 h-16 sm:h-20 flex items-center justify-between">
+            <!-- Left Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-[0.18em] text-charcoal/80">
+                <a href="#collection" class="hover:text-charcoal transition-colors py-1">Collection</a>
+                <a href="#lookbook" class="hover:text-charcoal transition-colors py-1">Lookbook</a>
+                <a href="#atelier" class="hover:text-charcoal transition-colors py-1">Tailoring &amp; Craft</a>
+                <button type="button" onclick="openSizeGuide()" class="hover:text-charcoal transition-colors py-1 uppercase tracking-[0.18em]">Size Guide</button>
+            </nav>
+
+            <!-- Mobile Menu Trigger -->
+            <button id="mobile-menu-btn" aria-label="Open Navigation" class="md:hidden p-2 -ml-2 text-charcoal hover:opacity-70 transition-opacity">
+                <i id="mobile-menu-icon" class="fa-solid fa-bars text-base"></i>
+            </button>
+
+            <!-- Centered Luxury Wordmark -->
+            <a href="#" class="font-serif text-2xl sm:text-3xl tracking-[0.24em] uppercase font-medium text-charcoal text-center">
+                Man Loly
+            </a>
+
+            <!-- Right Utilities: Journal / Bag -->
+            <div class="flex items-center gap-5 sm:gap-7">
+                <a href="#newsletter" class="hidden sm:inline-block text-xs uppercase tracking-[0.18em] text-charcoal/80 hover:text-charcoal transition-colors">
+                    Journal
+                </a>
+                <button onclick="openBag()" aria-label="Open Shopping Bag" class="flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-charcoal hover:opacity-75 transition-opacity py-2">
+                    <span class="hidden sm:inline">Bag</span>
+                    <i class="fa-solid fa-bag-shopping sm:hidden text-sm"></i>
+                    <span id="header-bag-count" class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 border border-charcoal text-[11px] font-medium">
+                        0
+                    </span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-nav" class="hidden md:hidden border-t border-hairline bg-alabaster px-6 py-6 space-y-4">
+            <a href="#collection" class="mobile-nav-link block text-xs uppercase tracking-[0.2em] py-2 border-b border-hairline/60">Collection AW26</a>
+            <a href="#lookbook" class="mobile-nav-link block text-xs uppercase tracking-[0.2em] py-2 border-b border-hairline/60">Editorial Lookbook</a>
+            <a href="#atelier" class="mobile-nav-link block text-xs uppercase tracking-[0.2em] py-2 border-b border-hairline/60">Tailoring &amp; Craft</a>
+            <button type="button" onclick="openSizeGuide()" class="mobile-nav-link w-full text-left block text-xs uppercase tracking-[0.2em] py-2 border-b border-hairline/60">Size Guide &amp; Fit Finder</button>
+            <a href="#newsletter" class="mobile-nav-link block text-xs uppercase tracking-[0.2em] py-2">Journal &amp; Private Client</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- FULL-BLEED MENSWEAR CAMPAIGN HERO BANNER -->
+        <section class="relative w-full min-h-[78vh] lg:min-h-[86vh] flex items-end border-b border-hairline overflow-hidden bg-charcoal">
+            <!-- Editorial Menswear Campaign Visual -->
+            <img
+                src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=2000&q=85"
+                alt="MAN LOLY Autumn Winter 2026 Menswear Campaign"
+                onerror="this.src='https://placehold.co/1920x1080/121212/FAF9F6?text=MAN+LOLY+%E2%80%94+AW26+MENSWEAR'"
+                class="absolute inset-0 w-full h-full object-cover object-center opacity-80 scale-[1.01] transition-transform duration-1000"
+            >
+            <!-- Subtle Editorial Vignette Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/35 to-charcoal/20"></div>
+
+            <!-- Hero Campaign Typography & CTA -->
+            <div class="relative z-10 w-full max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-12 pb-12 sm:pb-16 lg:pb-20 pt-32">
+                <div class="max-w-3xl text-alabaster">
+                    <p class="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-alabaster/80 mb-4">
+                        Milan &bull; Tokyo &bull; Paris &mdash; Menswear Runway Study
+                    </p>
+                    <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-normal leading-[1.04] tracking-tight uppercase">
+                        The Architectural <span class="italic font-normal capitalize">Silhouette</span> &mdash; AW26
+                    </h1>
+                    <p class="mt-5 text-sm sm:text-base text-alabaster/85 font-light max-w-xl leading-relaxed">
+                        Unstructured Neapolitan tailoring, double-faced Biella cashmere overcoats, and Okayama selvedge workwear engineered for the modern masculine wardrobe.
+                    </p>
+                    <div class="mt-8 flex flex-wrap items-center gap-4">
+                        <a href="#collection" class="px-8 py-4 bg-alabaster text-charcoal text-xs uppercase tracking-[0.2em] font-medium hover:bg-ivory transition-colors">
+                            Explore AW26 Collection
+                        </a>
+                        <a href="#lookbook" class="px-8 py-4 border border-alabaster/50 text-alabaster text-xs uppercase tracking-[0.2em] font-medium hover:bg-alabaster/10 transition-colors">
+                            View Lookbook
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CURATED MENSWEAR COLLECTION & CATEGORY FILTERING -->
+        <section id="collection" class="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-12 py-16 sm:py-24">
+            <!-- Section Header + Filter Bar -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-hairline">
+                <div>
+                    <span class="text-[11px] uppercase tracking-[0.25em] text-stone block mb-2">Autumn / Winter 2026</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-normal tracking-tight text-charcoal">
+                        Menswear <span class="italic text-stone">Archive</span>
+                    </h2>
+                </div>
+
+                <!-- Interactive Category Filter Tabs -->
+                <div role="tablist" aria-label="Filter menswear collection by category" class="flex flex-wrap items-center gap-2 sm:gap-6">
+                    <button onclick="filterProducts('All')" data-filter="All" class="filter-btn text-xs uppercase tracking-[0.18em] py-2 px-3 sm:px-1 border-b border-charcoal text-charcoal font-medium transition-all">
+                        All <span class="text-stone ml-0.5">(8)</span>
+                    </button>
+                    <button onclick="filterProducts('Tailoring & Outerwear')" data-filter="Tailoring & Outerwear" class="filter-btn text-xs uppercase tracking-[0.18em] py-2 px-3 sm:px-1 border-b border-transparent text-stone hover:text-charcoal transition-all">
+                        Tailoring &amp; Outerwear
+                    </button>
+                    <button onclick="filterProducts('Knitwear & Essentials')" data-filter="Knitwear & Essentials" class="filter-btn text-xs uppercase tracking-[0.18em] py-2 px-3 sm:px-1 border-b border-transparent text-stone hover:text-charcoal transition-all">
+                        Knitwear &amp; Essentials
+                    </button>
+                    <button onclick="filterProducts('Leather & Accessories')" data-filter="Leather & Accessories" class="filter-btn text-xs uppercase tracking-[0.18em] py-2 px-3 sm:px-1 border-b border-transparent text-stone hover:text-charcoal transition-all">
+                        Leather &amp; Accessories
+                    </button>
+                </div>
+            </div>
+
+            <!-- Active Filter Status & Count -->
+            <div class="flex flex-wrap items-center justify-between gap-3 py-4 text-xs text-stone">
+                <div class="flex items-center gap-3">
+                    <span id="filter-status-label">Showing all 8 AW26 menswear pieces</span>
+                    <span id="recommended-size-badge" class="hidden items-center gap-1.5 px-2.5 py-1 bg-charcoal text-alabaster text-[10px] uppercase tracking-[0.16em]">
+                        <span>Recommended: <strong id="recommended-size-badge-text">M / 48</strong></span>
+                        <button type="button" onclick="clearRecommendedSize()" aria-label="Clear recommended size" class="ml-1 opacity-75 hover:opacity-100">&times;</button>
+                    </span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <span class="uppercase tracking-[0.16em] hidden lg:inline">Joined IT / INTL Sizing &bull; Select size directly on card</span>
+                    <button type="button" onclick="openSizeGuide()" class="inline-flex items-center gap-2 px-3.5 py-1.5 border border-charcoal/30 bg-ivory text-charcoal text-[11px] uppercase tracking-[0.18em] hover:bg-charcoal hover:text-alabaster transition-colors">
+                        <i class="fa-solid fa-ruler-horizontal text-[10px]"></i>
+                        <span>Find Your Size</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Responsive Editorial Product Grid -->
+            <div id="product-grid" class="mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12">
+                <!-- Rendered dynamically via JS -->
+            </div>
+        </section>
+
+        <!-- EDITORIAL LOOKBOOK DIPTYCH -->
+        <section id="lookbook" class="border-t border-b border-hairline bg-ivory/60">
+            <div class="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-12 py-16 sm:py-24">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                    <div class="lg:col-span-5 space-y-6">
+                        <span class="text-[11px] uppercase tracking-[0.25em] text-stone">Lookbook Study &mdash; 04</span>
+                        <h2 class="font-serif text-3xl sm:text-5xl font-normal leading-[1.1] text-charcoal">
+                            Sartorial Discipline in <span class="italic">Monolith Gray.</span>
+                        </h2>
+                        <p class="text-sm sm:text-base text-stone font-light leading-relaxed">
+                            Shot on location in Milan's rationalist courtyard architecture, Study 04 examines relaxed double-breasted proportions layered over fine-gauge merino knitwear and pleated flannel trousers.
+                        </p>
+                        <div class="pt-2 border-t border-hairline grid grid-cols-2 gap-6 text-xs">
+                            <div>
+                                <span class="uppercase tracking-[0.18em] text-stone block mb-1">Key Silhouette</span>
+                                <span class="font-medium text-charcoal">Double-Breasted Cashmere Overcoat</span>
+                            </div>
+                            <div>
+                                <span class="uppercase tracking-[0.18em] text-stone block mb-1">Mill Provenance</span>
+                                <span class="font-medium text-charcoal">Biella, Piedmont &mdash; 720 GSM</span>
+                            </div>
+                        </div>
+                        <div class="pt-2">
+                            <button onclick="openQuickView(1)" class="px-7 py-3.5 border border-charcoal text-xs uppercase tracking-[0.2em] text-charcoal hover:bg-charcoal hover:text-alabaster transition-colors">
+                                Shop the Runway Look
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="aspect-[3/4] overflow-hidden bg-hairline border border-hairline">
+                            <img
+                                src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=80"
+                                alt="MAN LOLY Menswear Lookbook 01"
+                                onerror="this.src='https://placehold.co/750x1000/E5E2DC/121212?text=MAN+LOLY+LOOK+01'"
+                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                            >
+                        </div>
+                        <div class="aspect-[3/4] overflow-hidden bg-hairline border border-hairline sm:mt-10">
+                            <img
+                                src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=80"
+                                alt="MAN LOLY Menswear Lookbook 02"
+                                onerror="this.src='https://placehold.co/750x1000/E5E2DC/121212?text=MAN+LOLY+LOOK+02'"
+                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAILORING & CRAFTSMANSHIP PILLARS SECTION -->
+        <section id="atelier" class="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-12 py-20 sm:py-28">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <span class="text-[11px] uppercase tracking-[0.25em] text-stone">Tailoring &amp; Craft</span>
+                <h2 class="mt-3 font-serif text-3xl sm:text-5xl font-normal text-charcoal leading-tight">
+                    Menswear Architecture, <span class="italic">Built for Decades.</span>
+                </h2>
+                <p class="mt-4 text-sm sm:text-base text-stone font-light leading-relaxed">
+                    Every MAN LOLY garment bridges Savile Row structural integrity with weightless Italian ease—cut in numbered batches from heritage mills in Biella, Como, and Okayama.
+                </p>
+            </div>
+
+            <!-- 3-Column Hairline Architectural Pillars -->
+            <div class="grid grid-cols-1 md:grid-cols-3 border-t border-l border-hairline">
+                <div class="p-8 sm:p-10 border-r border-b border-hairline space-y-4">
+                    <span class="font-serif italic text-2xl text-stone">01.</span>
+                    <h3 class="font-serif text-2xl font-normal text-charcoal">Italian Mill Textiles</h3>
+                    <p class="text-sm text-stone font-light leading-relaxed">
+                        We partner exclusively with family-owned weavers in Biella and Prato for traceable virgin wool, double-faced cashmere, and high-twist tropical worsteds.
+                    </p>
+                </div>
+                <div class="p-8 sm:p-10 border-r border-b border-hairline space-y-4">
+                    <span class="font-serif italic text-2xl text-stone">02.</span>
+                    <h3 class="font-serif text-2xl font-normal text-charcoal">Unstructured Tailoring</h3>
+                    <p class="text-sm text-stone font-light leading-relaxed">
+                        Minimalist horsehair chest canvases, hand-set shirt shoulders, and natural corozo nut buttons create fluid movement without rigid bulk.
+                    </p>
+                </div>
+                <div class="p-8 sm:p-10 border-r border-b border-hairline space-y-4">
+                    <span class="font-serif italic text-2xl text-stone">03.</span>
+                    <h3 class="font-serif text-2xl font-normal text-charcoal">Lifetime Garment Care</h3>
+                    <p class="text-sm text-stone font-light leading-relaxed">
+                        Each numbered piece includes complimentary seasonal pressing, re-buttoning, and structural alterations at our Milan, Paris, and Tokyo salons.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRIVATE CLIENT NEWSLETTER SIGNUP -->
+        <section id="newsletter" class="border-t border-hairline bg-ivory">
+            <div class="max-w-2xl mx-auto px-4 sm:px-8 py-20 text-center">
+                <span class="text-[11px] uppercase tracking-[0.25em] text-stone">Private Client Dispatch</span>
+                <h2 class="mt-3 font-serif text-3xl sm:text-4xl font-normal text-charcoal">
+                    Join the MAN LOLY Private Register
+                </h2>
+                <p class="mt-3 text-sm text-stone font-light">
+                    Receive priority invitations to runway presentations, made-to-measure trunk shows, and private archive releases.
+                </p>
+
+                <!-- Signup Form -->
+                <form id="newsletter-form" onsubmit="handleNewsletterSubmit(event)" class="mt-8 flex flex-col sm:flex-row gap-3 max-w-lg mx-auto">
+                    <label for="newsletter-email" class="sr-only">Email address</label>
+                    <input
+                        id="newsletter-email"
+                        type="email"
+                        required
+                        placeholder="Enter your email address"
+                        class="flex-1 px-5 py-3.5 bg-alabaster border border-charcoal/25 text-sm text-charcoal placeholder:text-stone focus:outline-none focus:border-charcoal transition-colors"
+                    >
+                    <button type="submit" class="px-8 py-3.5 bg-charcoal text-alabaster text-xs uppercase tracking-[0.2em] font-medium hover:bg-charcoal/90 transition-colors shrink-0">
+                        Subscribe
+                    </button>
+                </form>
+
+                <!-- Confirmation State -->
+                <div id="newsletter-confirmation" class="hidden mt-8 p-5 border border-charcoal/20 bg-alabaster max-w-lg mx-auto">
+                    <p class="font-serif italic text-xl text-charcoal">You are registered on the Private List.</p>
+                    <p class="mt-1 text-xs text-stone tracking-wide">
+                        Expect an invitation ahead of our Spring/Summer 2027 Milan showroom appointments.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- MINIMAL EDITORIAL FOOTER -->
+    <footer class="border-t border-hairline bg-alabaster text-charcoal">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-12 py-14">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-hairline">
+                <div>
+                    <a href="#" class="font-serif text-2xl tracking-[0.22em] uppercase">Man Loly</a>
+                    <p class="mt-3 text-xs text-stone leading-relaxed max-w-xs">
+                        Contemporary architectural menswear crafted in limited editions from heritage Italian and Japanese textiles.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-[11px] uppercase tracking-[0.2em] text-stone mb-4">Client Services</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="#collection" class="hover:underline">Express Shipping &amp; Returns</a></li>
+                        <li><a href="#atelier" class="hover:underline">Lifetime Garment Care</a></li>
+                        <li><button type="button" onclick="openSizeGuide()" class="hover:underline text-left">Sartorial Size Guide &amp; Fit Finder</button></li>
+                        <li><a href="#newsletter" class="hover:underline">Made-to-Measure Appointments</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-[11px] uppercase tracking-[0.2em] text-stone mb-4">Flagship Salons</h4>
+                    <ul class="space-y-2.5 text-xs text-stone">
+                        <li>Milan &mdash; Via Gesù 12, Quadrilatero</li>
+                        <li>Paris &mdash; 28 Rue des Francs-Bourgeois</li>
+                        <li>Tokyo &mdash; Aoyama 5-7-21, Minato-ku</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-[11px] uppercase tracking-[0.2em] text-stone mb-4">Editorial</h4>
+                    <div class="flex items-center gap-5 text-xs uppercase tracking-[0.16em]">
+                        <a href="#newsletter" class="hover:underline">Instagram</a>
+                        <a href="#newsletter" class="hover:underline">Are.na</a>
+                        <a href="#newsletter" class="hover:underline">Journal</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] uppercase tracking-[0.16em] text-stone">
+                <span>&copy; 2026 MAN LOLY MENSWEAR. ALL RIGHTS RESERVED.</span>
+                <span>PRIVACY POLICY &bull; TERMS OF SERVICE</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- PRODUCT QUICK-VIEW MODAL WITH MENSWEAR SIZE SELECTION -->
+    <div id="quickview-modal" role="dialog" aria-modal="true" aria-labelledby="qv-title" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-charcoal/60 backdrop-blur-xs">
+        <div class="relative w-full max-w-4xl bg-alabaster border border-charcoal/20 shadow-2xl overflow-hidden max-h-[92vh] overflow-y-auto">
+            <!-- Close Button -->
+            <button onclick="closeQuickView()" aria-label="Close product quick-view" class="absolute top-4 right-4 z-10 w-10 h-10 bg-alabaster/90 border border-hairline flex items-center justify-center text-charcoal hover:bg-charcoal hover:text-alabaster transition-colors">
+                <i class="fa-solid fa-xmark text-sm"></i>
+            </button>
+
+            <div class="grid grid-cols-1 md:grid-cols-2">
+                <!-- Left Product Editorial Image -->
+                <div class="aspect-[3/4] md:aspect-auto bg-ivory border-b md:border-b-0 md:border-r border-hairline">
+                    <img id="qv-image" src="" alt="" class="w-full h-full object-cover">
+                </div>
+
+                <!-- Right Product Details & Size Selector -->
+                <div class="p-6 sm:p-10 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between text-[11px] uppercase tracking-[0.22em] text-stone">
+                            <span id="qv-category">Tailoring &amp; Outerwear</span>
+                            <span id="qv-edition">Edition of 100</span>
+                        </div>
+                        <h3 id="qv-title" class="mt-2 font-serif text-3xl sm:text-4xl font-normal text-charcoal">
+                            Garment Name
+                        </h3>
+                        <p id="qv-price" class="mt-2 text-lg font-normal text-charcoal">$0</p>
+
+                        <p id="qv-description" class="mt-5 text-sm text-stone font-light leading-relaxed">
+                            Product description.
+                        </p>
+
+                        <!-- Fabric & Origin Spec -->
+                        <div class="mt-6 pt-5 border-t border-hairline space-y-2.5 text-xs">
+                            <div class="flex justify-between gap-4">
+                                <span class="text-stone uppercase tracking-[0.14em] shrink-0">Composition</span>
+                                <span id="qv-fabric" class="text-charcoal font-medium text-right">100% Cashmere</span>
+                            </div>
+                            <div class="flex justify-between gap-4">
+                                <span class="text-stone uppercase tracking-[0.14em] shrink-0">Textile Origin</span>
+                                <span id="qv-origin" class="text-charcoal font-medium text-right">Biella, Italy</span>
+                            </div>
+                            <div class="flex justify-between gap-4">
+                                <span class="text-stone uppercase tracking-[0.14em] shrink-0">Fit Notes</span>
+                                <span id="qv-fit" class="text-charcoal font-medium text-right">True to sartorial size</span>
+                            </div>
+                        </div>
+
+                        <!-- Size Selection -->
+                        <div class="mt-7">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-xs uppercase tracking-[0.18em] text-charcoal font-medium">Select Joined Size (INTL / IT)</span>
+                                <button type="button" onclick="openSizeGuide()" class="text-[11px] uppercase tracking-[0.14em] text-charcoal underline underline-offset-4 hover:opacity-70 transition-opacity">
+                                    Size &amp; Fit Guide
+                                </button>
+                            </div>
+                            <div id="qv-size-buttons" class="grid grid-cols-3 gap-2">
+                                <!-- Size buttons injected dynamically -->
+                            </div>
+                            <p class="mt-2.5 text-[11px] text-stone">Model is 188cm / 6&prime;2&Prime; and wears joined size M / 48.</p>
+                        </div>
+                    </div>
+
+                    <!-- Add to Bag CTA -->
+                    <div class="mt-8 pt-6 border-t border-hairline">
+                        <button id="qv-add-btn" onclick="addSelectedProductToBag()" class="w-full py-4 bg-charcoal text-alabaster text-xs uppercase tracking-[0.22em] font-medium hover:bg-charcoal/90 transition-colors">
+                            Add to Bag
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- UNIFIED SIZE GUIDE & FIT FINDER MODAL -->
+    <div id="sizeguide-modal" role="dialog" aria-modal="true" aria-labelledby="sg-title" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-charcoal/60 backdrop-blur-xs">
+        <div class="relative w-full max-w-4xl bg-alabaster border border-charcoal/20 shadow-2xl overflow-hidden max-h-[92vh] overflow-y-auto">
+            <!-- Modal Header -->
+            <div class="px-6 sm:px-10 py-6 border-b border-hairline flex items-start justify-between gap-4 bg-ivory/60">
+                <div>
+                    <span class="text-[11px] uppercase tracking-[0.24em] text-stone block mb-1">MAN LOLY Sartorial Standard</span>
+                    <h3 id="sg-title" class="font-serif text-3xl sm:text-4xl font-normal text-charcoal">
+                        Unified Size Guide &amp; <span class="italic">Fit Finder</span>
+                    </h3>
+                </div>
+                <button type="button" onclick="closeSizeGuide()" aria-label="Close Size Guide" class="w-10 h-10 bg-alabaster border border-hairline flex items-center justify-center text-charcoal hover:bg-charcoal hover:text-alabaster transition-colors shrink-0">
+                    <i class="fa-solid fa-xmark text-sm"></i>
+                </button>
+            </div>
+
+            <div class="p-6 sm:p-10 space-y-10">
+                <!-- Interactive Fit Recommender Calculator -->
+                <div class="p-6 sm:p-8 bg-ivory border border-hairline space-y-6">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-hairline pb-4">
+                        <div>
+                            <h4 class="font-serif text-2xl font-normal text-charcoal">Interactive Fit Recommender</h4>
+                            <p class="text-xs text-stone mt-0.5">Calculate your joined INTL / IT sartorial size from your proportions and preferred drape.</p>
+                        </div>
+                        <!-- Metric / Imperial Toggle for Recommender & Table -->
+                        <div class="inline-flex border border-charcoal/25 bg-alabaster self-start">
+                            <button type="button" id="unit-cm-btn" onclick="setMeasurementUnit('cm')" class="px-3.5 py-1.5 text-[11px] uppercase tracking-[0.16em] bg-charcoal text-alabaster font-medium transition-colors">
+                                CM / KG
+                            </button>
+                            <button type="button" id="unit-in-btn" onclick="setMeasurementUnit('in')" class="px-3.5 py-1.5 text-[11px] uppercase tracking-[0.16em] text-charcoal hover:bg-ivory transition-colors">
+                                IN / LBS
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <!-- Height Input -->
+                        <div>
+                            <label for="fit-height" id="fit-height-label" class="block text-[11px] uppercase tracking-[0.16em] text-stone mb-2">
+                                Height (cm)
+                            </label>
+                            <input
+                                id="fit-height"
+                                type="number"
+                                value="182"
+                                min="150"
+                                max="215"
+                                oninput="calculateRecommendedSize()"
+                                class="w-full px-4 py-3 bg-alabaster border border-hairline text-sm text-charcoal focus:outline-none focus:border-charcoal"
+                            >
+                        </div>
+
+                        <!-- Weight Input -->
+                        <div>
+                            <label for="fit-weight" id="fit-weight-label" class="block text-[11px] uppercase tracking-[0.16em] text-stone mb-2">
+                                Weight (kg)
+                            </label>
+                            <input
+                                id="fit-weight"
+                                type="number"
+                                value="78"
+                                min="45"
+                                max="150"
+                                oninput="calculateRecommendedSize()"
+                                class="w-full px-4 py-3 bg-alabaster border border-hairline text-sm text-charcoal focus:outline-none focus:border-charcoal"
+                            >
+                        </div>
+
+                        <!-- Preferred Drape Selector -->
+                        <div>
+                            <label for="fit-drape" class="block text-[11px] uppercase tracking-[0.16em] text-stone mb-2">
+                                Preferred Silhouette
+                            </label>
+                            <select
+                                id="fit-drape"
+                                onchange="calculateRecommendedSize()"
+                                class="w-full px-4 py-3 bg-alabaster border border-hairline text-sm text-charcoal focus:outline-none focus:border-charcoal"
+                            >
+                                <option value="tailored">Tailored / True to Size</option>
+                                <option value="relaxed">Relaxed Architectural Drape</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Recommender Output & Apply CTA -->
+                    <div class="pt-4 border-t border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <span class="text-[11px] uppercase tracking-[0.18em] text-stone block">Recommended Joined Size</span>
+                            <div class="flex items-baseline gap-3 mt-1">
+                                <span id="recommender-result-size" class="font-serif text-3xl text-charcoal">M / 48</span>
+                                <span id="recommender-result-note" class="text-xs text-stone">Balanced Neapolitan shoulder with clean chest drape</span>
+                            </div>
+                        </div>
+                        <button type="button" onclick="applyRecommendedSizeToCatalog()" class="px-6 py-3.5 bg-charcoal text-alabaster text-xs uppercase tracking-[0.2em] font-medium hover:bg-charcoal/90 transition-colors shrink-0">
+                            Apply <span id="apply-size-btn-label">M / 48</span> to Catalog
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Unified Joined Size Conversion Table -->
+                <div>
+                    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-4">
+                        <div>
+                            <h4 class="font-serif text-2xl font-normal text-charcoal">Joined International &amp; IT/EU Conversion</h4>
+                            <p class="text-xs text-stone mt-0.5">Body measurements corresponding to MAN LOLY joined garment sizing.</p>
+                        </div>
+                        <span id="table-unit-indicator" class="text-[11px] uppercase tracking-[0.18em] text-stone">Measurements in Centimeters (CM)</span>
+                    </div>
+
+                    <div class="overflow-x-auto border border-hairline">
+                        <table class="w-full text-left border-collapse text-xs">
+                            <thead>
+                                <tr class="bg-ivory border-b border-hairline text-[11px] uppercase tracking-[0.16em] text-stone">
+                                    <th class="py-3.5 px-4 font-medium text-charcoal">Joined Size</th>
+                                    <th class="py-3.5 px-4 font-medium">INTL</th>
+                                    <th class="py-3.5 px-4 font-medium">IT / EU</th>
+                                    <th class="py-3.5 px-4 font-medium">UK / US</th>
+                                    <th class="py-3.5 px-4 font-medium">Chest</th>
+                                    <th class="py-3.5 px-4 font-medium">Waist</th>
+                                    <th class="py-3.5 px-4 font-medium">Shoulder</th>
+                                </tr>
+                            </thead>
+                            <tbody id="size-conversion-tbody" class="divide-y divide-hairline">
+                                <!-- Rendered dynamically via JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SLIDE-OUT SHOPPING BAG DRAWER -->
+    <div id="bag-overlay" onclick="closeBag()" class="fixed inset-0 z-50 hidden bg-charcoal/50 backdrop-blur-xs transition-opacity"></div>
+
+    <aside id="bag-drawer" aria-label="Shopping Bag" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-alabaster border-l border-hairline shadow-2xl transform translate-x-full transition-transform duration-300 ease-out flex flex-col">
+        <!-- Drawer Header -->
+        <div class="px-6 py-5 border-b border-hairline flex items-center justify-between">
+            <div>
+                <h3 class="font-serif text-2xl font-normal text-charcoal">Shopping Bag</h3>
+                <p id="bag-drawer-count" class="text-[11px] uppercase tracking-[0.18em] text-stone mt-0.5">0 Items</p>
+            </div>
+            <button onclick="closeBag()" aria-label="Close Shopping Bag" class="w-10 h-10 border border-hairline flex items-center justify-center text-charcoal hover:bg-charcoal hover:text-alabaster transition-colors">
+                <i class="fa-solid fa-xmark text-sm"></i>
+            </button>
+        </div>
+
+        <!-- Complimentary Express Shipping Progress Bar ($250 Threshold) -->
+        <div class="px-6 py-3.5 bg-ivory border-b border-hairline space-y-2">
+            <div class="flex items-center justify-between text-[11px] uppercase tracking-[0.14em] text-charcoal">
+                <span id="shipping-status-text">Complimentary express shipping unlocked</span>
+                <span id="shipping-status-badge" class="font-medium">$250+</span>
+            </div>
+            <div class="w-full h-1 bg-hairline overflow-hidden">
+                <div id="shipping-progress-bar" class="h-full bg-charcoal transition-all duration-300" style="width: 100%"></div>
+            </div>
+        </div>
+
+        <!-- Cart Items List -->
+        <div id="bag-items-container" class="flex-1 overflow-y-auto px-6 py-6 divide-y divide-hairline">
+            <!-- Rendered dynamically via JS -->
+        </div>
+
+        <!-- Drawer Footer: Subtotal & Checkout -->
+        <div id="bag-footer" class="p-6 border-t border-hairline bg-ivory/70 space-y-4">
+            <div class="flex items-center justify-between text-xs uppercase tracking-[0.18em] text-stone">
+                <span>Express Courier</span>
+                <span id="bag-shipping-cost">Complimentary</span>
+            </div>
+            <div class="flex items-baseline justify-between">
+                <span class="text-xs uppercase tracking-[0.2em] font-medium text-charcoal">Subtotal</span>
+                <span id="bag-subtotal" class="font-serif text-2xl text-charcoal">$0</span>
+            </div>
+            <button onclick="handleCheckout()" id="checkout-btn" class="w-full py-4 bg-charcoal text-alabaster text-xs uppercase tracking-[0.22em] font-medium hover:bg-charcoal/90 transition-colors disabled:opacity-40 disabled:cursor-not-allowed">
+                Proceed to Checkout
+            </button>
+        </div>
+    </aside>
+
+    <!-- Minimal Editorial Toast Feedback -->
+    <div id="editorial-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden px-6 py-3.5 bg-charcoal text-alabaster text-xs uppercase tracking-[0.18em] shadow-xl border border-alabaster/15 text-center">
+        <span id="editorial-toast-msg">Added to bag</span>
+    </div>
+
+    <script>
+        // ==========================================
+        // 1. CURATED AW26 MENSWEAR CATALOG DATA
+        // ==========================================
+        const SIZE_CHART = [
+            {
+                joined: 'S / 46',
+                intl: 'S',
+                it: '46',
+                ukUs: '36"',
+                chestCm: '92 – 96 cm',
+                chestIn: '36.2 – 37.8"',
+                waistCm: '76 – 80 cm',
+                waistIn: '30.0 – 31.5"',
+                shoulderCm: '44.5 cm',
+                shoulderIn: '17.5"'
+            },
+            {
+                joined: 'M / 48',
+                intl: 'M',
+                it: '48',
+                ukUs: '38"',
+                chestCm: '97 – 101 cm',
+                chestIn: '38.2 – 39.8"',
+                waistCm: '81 – 85 cm',
+                waistIn: '31.9 – 33.5"',
+                shoulderCm: '46.0 cm',
+                shoulderIn: '18.1"'
+            },
+            {
+                joined: 'L / 50',
+                intl: 'L',
+                it: '50',
+                ukUs: '40"',
+                chestCm: '102 – 106 cm',
+                chestIn: '40.2 – 41.7"',
+                waistCm: '86 – 90 cm',
+                waistIn: '33.9 – 35.4"',
+                shoulderCm: '47.5 cm',
+                shoulderIn: '18.7"'
+            },
+            {
+                joined: 'XL / 52',
+                intl: 'XL',
+                it: '52',
+                ukUs: '42"',
+                chestCm: '107 – 111 cm',
+                chestIn: '42.1 – 43.7"',
+                waistCm: '91 – 96 cm',
+                waistIn: '35.8 – 37.8"',
+                shoulderCm: '49.0 cm',
+                shoulderIn: '19.3"'
+            },
+            {
+                joined: 'XXL / 54',
+                intl: 'XXL',
+                it: '54',
+                ukUs: '44"',
+                chestCm: '112 – 116 cm',
+                chestIn: '44.1 – 45.7"',
+                waistCm: '97 – 102 cm',
+                waistIn: '38.2 – 40.2"',
+                shoulderCm: '50.5 cm',
+                shoulderIn: '19.9"'
+            }
+        ];
+
+        const PRODUCTS = [
+            {
+                id: 1,
+                name: 'Double-Breasted Cashmere Overcoat',
+                category: 'Tailoring & Outerwear',
+                price: 1650,
+                edition: 'Edition of 100',
+                fabric: '100% Double-Faced Cashmere (720 GSM)',
+                origin: 'Biella, Italy',
+                fit: 'Relaxed over-the-jacket tailoring',
+                sizes: ['S / 46', 'M / 48', 'L / 50', 'XL / 52', 'XXL / 54'],
+                image: 'https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=900&q=80',
+                hoverImage: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80',
+                description: 'Peak-lapel 6x2 overcoat hand-finished in Piedmont with unlined split-seam construction, natural horn buttons, and a sweeping calf-length silhouette.'
+            },
+            {
+                id: 2,
+                name: 'Structured Wool Trouser',
+                category: 'Tailoring & Outerwear',
+                price: 580,
+                edition: 'Permanent Archive',
+                fabric: '100% Super 140s Virgin Wool Flannel',
+                origin: 'Biella, Italy',
+                fit: 'High-rise, straight architectural leg',
+                sizes: ['S / 46', 'M / 48', 'L / 50', 'XL / 52', 'XXL / 54'],
+                image: 'https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=80',
+                hoverImage: 'https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=80',
+                description: 'Tailored full-length trouser engineered with deep reverse pleats, extended waistband tab, side adjusters, and crisp pressed front creases.'
+            },
+            {
+                id: 3,
+                name: 'Heavyweight Merino Turtleneck',
+                category: 'Knitwear & Essentials',
+                price: 440,
+                edition: 'Permanent Archive',
+                fabric: '100% Extra-Fine ZQ Merino Wool (5-Gauge)',
+                origin: 'Reggio Emilia, Italy',
+                fit: 'Structured regular fit with saddle shoulder',
+                sizes: ['S / 46', 'M / 48', 'L / 50', 'XL / 52', 'XXL / 54'],
+                image: 'https://images.unsplash.com/photo-1614975059251-992f11792b9f?auto=format&fit=crop&w=900&q=80',
+                hoverImage: 'https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=80',
+                description: 'Dense fisherman-knit rollneck designed to layer seamlessly beneath unstructured blazers or stand alone with sculptural collar drape.'
+            },
+            {
+                id: 4,
+                name: 'Japanese Selvedge Overshirt',
+                category: 'Tailoring & Outerwear',
+                price: 495,
+                edition: 'Edition of 150',
+                fabric: '13.5oz Rope-Dyed Organic Cotton Twill',
+                origin: 'Okayama, Japan',
+                fit: 'Boxy overshirt cut with gusseted hem',
+                sizes: ['S / 46', 'M / 48', 'L / 50', 'XL / 52', 'XXL / 54'],
+                image: 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=80',
+                hoverImage: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=900&q=80',
+                description: 'Woven on vintage Toyoda shuttle looms in Okayama, featuring concealed placket snaps, architectural chest pockets, and selvedge ID side vents.'
+            },
+            {
+                id: 5,
+                name: 'Full-Grain Calfskin Weekender',
+                category: 'Leather & Accessories',
+                price: 1280,
+                edition: 'Edition of 60',
+                fabric: '100% Vegetable-Tanned Tuscan Box Calf',
+                origin: 'Florence, Italy',
+                fit: '48L Cabin-Approved Architectural Duffel',
+                sizes: ['One Size'],
+                image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80',
+                hoverImage: 'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80',
+                description: 'Hand-stitched travel holdall with solid brushed palladium hardware, suede-lined interior compartments, and detachable bridle shoulder strap.'
+            },
+            {
+                id: 6,
+                name: 'Raw Silk Camp Collar Shirt',
+                category: 'Knitwear & Essentials',
+                price: 390,
+                edition: 'Edition of 120',
+                fabric: '100% Slub Tussah Raw Silk',
+                origin: 'Como, Italy',
+                fit: 'Fluid relaxed drape with straight hem',
+                sizes: ['S / 46', 'M / 48', 'L / 50', 'XL / 52', 'XXL / 54'],
+                image: 'https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=80',
+                hoverImage: 'https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=80',
+                description: 'Textured open-collar shirt woven in Como with natural matte luster, smoked mother-of-pearl buttons, and French-seamed interior construction.'
+            },
+            {
+                id: 7,
+                name: 'Sculpted Leather Derby',
+                category: 'Leather & Accessories',
+                price: 760,
+                edition: 'Edition of 90',
+                fabric: 'Hand-Burnished French Box Calfskin',
+                origin: 'Marche, Italy',
+                fit: 'Goodyear-welted anatomical last',
+                sizes: ['41 EU', '42 EU', '43 EU', '44 EU', '45 EU'],
+                image: 'https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?auto=format&fit=crop&w=900&q=80',
+                hoverImage: 'https://images.unsplash.com/photo-1533867617858-e7b97e060509?auto=format&fit=crop&w=900&q=80',
+                description: 'Minimalist three-eyelet derby crafted on a chiselled architectural toe last with storm-welted double leather outsole and stacked heel.'
+            },
+            {
+                id: 8,
+                name: 'Brushed Alpaca Cardigan',
+                category: 'Knitwear & Essentials',
+                price: 520,
+                edition: 'Edition of 110',
+                fabric: '78% Suri Alpaca, 22% Mulberry Silk',
+                origin: 'Prato, Italy',
+                fit: 'Slouchy dropped-shoulder silhouette',
+                sizes: ['S / 46', 'M / 48', 'L / 50', 'XL / 52', 'XXL / 54'],
+                image: 'https://images.unsplash.com/photo-1516826957135-700dedea698c?auto=format&fit=crop&w=900&q=80',
+                hoverImage: 'https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=80',
+                description: 'Plush brushed Suri alpaca V-neck cardigan finished with ribbed trims, deep welt pockets, and genuine dark horn buttons.'
+            }
+        ];
+
+        const FREE_SHIPPING_THRESHOLD = 250;
+
+        // ==========================================
+        // 2. APPLICATION STATE (UNIFIED SIZING)
+        // ==========================================
+        let currentFilter = 'All';
+        let activeModalProduct = null;
+        let selectedSize = null;
+        let recommendedJoinedSize = null;
+        let measurementUnit = 'cm';
+
+        // Synchronized per-product selected size map across Product Cards & Quick-View
+        const productSelectedSizes = {};
+        PRODUCTS.forEach(p => {
+            productSelectedSizes[p.id] = p.sizes.includes('M / 48') ? 'M / 48' : p.sizes[0];
+        });
+
+        let bag = [
+            {
+                productId: 3,
+                size: 'M / 48',
+                quantity: 1
+            }
+        ];
+
+        // ==========================================
+        // 3. RENDER MENSWEAR COLLECTION GRID
+        // ==========================================
+        function selectCardSize(event, productId, size) {
+            if (event) event.stopPropagation();
+            productSelectedSizes[productId] = size;
+
+            if (activeModalProduct && activeModalProduct.id === productId) {
+                selectedSize = size;
+                renderModalSizes();
+            }
+
+            renderProductGrid();
+        }
+
+        function addCardProductToBag(event, productId) {
+            if (event) event.stopPropagation();
+            const product = PRODUCTS.find(p => p.id === productId);
+            if (!product) return;
+
+            const size = productSelectedSizes[productId] || product.sizes[0];
+            const existing = bag.find(
+                item => item.productId === productId && item.size === size
+            );
+
+            if (existing) {
+                existing.quantity += 1;
+            } else {
+                bag.push({
+                    productId: productId,
+                    size: size,
+                    quantity: 1
+                });
+            }
+
+            updateBagUI();
+            openBag();
+            showToast(`${product.name} (${size}) added to bag`);
+        }
+
+        function renderProductGrid() {
+            const grid = document.getElementById('product-grid');
+            const filtered = currentFilter === 'All'
+                ? PRODUCTS
+                : PRODUCTS.filter(p => p.category === currentFilter);
+
+            document.getElementById('filter-status-label').textContent =
+                currentFilter === 'All'
+                    ? `Showing all ${filtered.length} AW26 menswear pieces`
+                    : `Showing ${filtered.length} pieces in ${currentFilter}`;
+
+            grid.innerHTML = filtered.map(product => {
+                const currentCardSize = productSelectedSizes[product.id] || product.sizes[0];
+                const sizePillsHtml = product.sizes.map(size => {
+                    const isSelected = size === currentCardSize;
+                    const isRecommended = recommendedJoinedSize && size === recommendedJoinedSize;
+                    return `
+                        <button
+                            type="button"
+                            onclick="selectCardSize(event, ${product.id}, '${size}')"
+                            title="${isRecommended ? 'Recommended Fit: ' + size : size}"
+                            class="px-2 py-1 text-[10px] uppercase tracking-[0.12em] border transition-colors ${
+                                isSelected
+                                    ? 'bg-charcoal text-alabaster border-charcoal font-medium'
+                                    : isRecommended
+                                        ? 'bg-ivory text-charcoal border-charcoal/60 font-medium'
+                                        : 'bg-alabaster text-stone border-hairline hover:border-charcoal hover:text-charcoal'
+                            }"
+                        >
+                            ${size}
+                        </button>
+                    `;
+                }).join('');
+
+                return `
+                    <article class="group flex flex-col">
+                        <!-- Editorial 3:4 Portrait Card with Hover Alternate Image -->
+                        <div onclick="openQuickView(${product.id})" class="relative aspect-[3/4] w-full overflow-hidden bg-ivory border border-hairline cursor-pointer">
+                            <img
+                                src="${product.image}"
+                                alt="${product.name}"
+                                onerror="this.src='https://placehold.co/750x1000/E5E2DC/121212?text=${encodeURIComponent(product.name)}'"
+                                class="w-full h-full object-cover object-center transition-opacity duration-500 ease-out group-hover:opacity-0"
+                            >
+                            <img
+                                src="${product.hoverImage}"
+                                alt="${product.name} — Alternate View"
+                                onerror="this.src='https://placehold.co/750x1000/121212/FAF9F6?text=${encodeURIComponent(product.name)}'"
+                                class="absolute inset-0 w-full h-full object-cover object-center opacity-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700 ease-out"
+                            >
+
+                            <!-- Fabric Provenance Badge -->
+                            <span class="absolute top-3 left-3 px-2.5 py-1 bg-alabaster/95 backdrop-blur-xs text-[10px] uppercase tracking-[0.16em] text-charcoal border border-hairline">
+                                ${product.origin}
+                            </span>
+
+                            <!-- Hover / Tap Quick View Bar -->
+                            <div class="absolute inset-x-0 bottom-0 p-3 translate-y-0 sm:translate-y-full sm:group-hover:translate-y-0 transition-transform duration-300">
+                                <button type="button" onclick="openQuickView(${product.id}); event.stopPropagation();" class="w-full py-2.5 bg-alabaster/95 backdrop-blur-md text-charcoal border border-charcoal/20 text-[11px] uppercase tracking-[0.2em] font-medium hover:bg-charcoal hover:text-alabaster transition-colors">
+                                    Quick View &amp; Details
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Minimalist Typography Caption -->
+                        <div class="pt-4 flex items-start justify-between gap-4">
+                            <div>
+                                <h3 onclick="openQuickView(${product.id})" class="font-serif text-xl font-normal text-charcoal group-hover:underline cursor-pointer leading-snug">
+                                    ${product.name}
+                                </h3>
+                                <p class="mt-0.5 text-[11px] uppercase tracking-[0.16em] text-stone">
+                                    ${product.edition}
+                                </p>
+                            </div>
+                            <span class="text-sm font-normal text-charcoal shrink-0">
+                                $${product.price.toLocaleString()}
+                            </span>
+                        </div>
+
+                        <!-- Unified Joined Size Selector Bar + Instant Grid Add-to-Bag -->
+                        <div class="mt-3.5 pt-3 border-t border-hairline space-y-2.5">
+                            <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Select joined size for ${product.name}">
+                                ${sizePillsHtml}
+                            </div>
+                            <button
+                                type="button"
+                                onclick="addCardProductToBag(event, ${product.id})"
+                                class="w-full py-2.5 border border-charcoal text-charcoal text-[11px] uppercase tracking-[0.18em] font-medium hover:bg-charcoal hover:text-alabaster transition-colors"
+                            >
+                                Add ${currentCardSize} to Bag
+                            </button>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        function filterProducts(category) {
+            currentFilter = category;
+
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.dataset.filter === category) {
+                    btn.classList.remove('border-transparent', 'text-stone');
+                    btn.classList.add('border-charcoal', 'text-charcoal', 'font-medium');
+                } else {
+                    btn.classList.remove('border-charcoal', 'text-charcoal', 'font-medium');
+                    btn.classList.add('border-transparent', 'text-stone');
+                }
+            });
+
+            renderProductGrid();
+        }
+
+        // ==========================================
+        // 4. PRODUCT QUICK-VIEW MODAL & SIZING
+        // ==========================================
+        function openQuickView(productId) {
+            const product = PRODUCTS.find(p => p.id === productId);
+            if (!product) return;
+
+            activeModalProduct = product;
+            selectedSize = productSelectedSizes[product.id] || (product.sizes.includes('M / 48') ? 'M / 48' : product.sizes[0]);
+            productSelectedSizes[product.id] = selectedSize;
+
+            document.getElementById('qv-image').src = product.image;
+            document.getElementById('qv-image').alt = product.name;
+            document.getElementById('qv-image').onerror = function () {
+                this.src = `https://placehold.co/750x1000/E5E2DC/121212?text=${encodeURIComponent(product.name)}`;
+            };
+            document.getElementById('qv-category').textContent = product.category;
+            document.getElementById('qv-edition').textContent = product.edition;
+            document.getElementById('qv-title').textContent = product.name;
+            document.getElementById('qv-price').textContent = `$${product.price.toLocaleString()}`;
+            document.getElementById('qv-description').textContent = product.description;
+            document.getElementById('qv-fabric').textContent = product.fabric;
+            document.getElementById('qv-origin').textContent = product.origin;
+            document.getElementById('qv-fit').textContent = product.fit;
+
+            renderModalSizes();
+
+            const modal = document.getElementById('quickview-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        function renderModalSizes() {
+            const container = document.getElementById('qv-size-buttons');
+            container.innerHTML = activeModalProduct.sizes.map(size => {
+                const isSelected = size === selectedSize;
+                const isRecommended = recommendedJoinedSize && size === recommendedJoinedSize;
+                return `
+                    <button
+                        type="button"
+                        onclick="selectSize('${size}')"
+                        class="py-3 px-2 text-xs uppercase tracking-[0.14em] border transition-colors ${
+                            isSelected
+                                ? 'bg-charcoal text-alabaster border-charcoal font-medium'
+                                : isRecommended
+                                    ? 'bg-ivory text-charcoal border-charcoal/60 font-medium'
+                                    : 'bg-alabaster text-charcoal border-hairline hover:border-charcoal'
+                        }"
+                    >
+                        ${size}${isRecommended && !isSelected ? ' &bull;' : ''}
+                    </button>
+                `;
+            }).join('');
+
+            const addBtn = document.getElementById('qv-add-btn');
+            if (addBtn && selectedSize) {
+                addBtn.textContent = `Add ${selectedSize} to Bag`;
+            }
+        }
+
+        function selectSize(size) {
+            selectedSize = size;
+            if (activeModalProduct) {
+                productSelectedSizes[activeModalProduct.id] = size;
+                renderProductGrid();
+            }
+            renderModalSizes();
+        }
+
+        function closeQuickView() {
+            const modal = document.getElementById('quickview-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            if (document.getElementById('sizeguide-modal').classList.contains('hidden')) {
+                document.body.classList.remove('overflow-hidden');
+            }
+        }
+
+        function addSelectedProductToBag() {
+            if (!activeModalProduct || !selectedSize) return;
+
+            const existing = bag.find(
+                item => item.productId === activeModalProduct.id && item.size === selectedSize
+            );
+
+            if (existing) {
+                existing.quantity += 1;
+            } else {
+                bag.push({
+                    productId: activeModalProduct.id,
+                    size: selectedSize,
+                    quantity: 1
+                });
+            }
+
+            updateBagUI();
+            closeQuickView();
+            openBag();
+            showToast(`${activeModalProduct.name} (${selectedSize}) added to bag`);
+        }
+
+        // ==========================================
+        // 5. UNIFIED SIZE GUIDE & FIT FINDER MODAL
+        // ==========================================
+        function openSizeGuide() {
+            calculateRecommendedSize();
+            renderSizeConversionTable();
+            const modal = document.getElementById('sizeguide-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        function closeSizeGuide() {
+            const modal = document.getElementById('sizeguide-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            if (document.getElementById('quickview-modal').classList.contains('hidden')) {
+                document.body.classList.remove('overflow-hidden');
+            }
+        }
+
+        function setMeasurementUnit(unit) {
+            if (measurementUnit === unit) return;
+            const heightInput = document.getElementById('fit-height');
+            const weightInput = document.getElementById('fit-weight');
+            const currentH = parseFloat(heightInput.value) || (unit === 'in' ? 182 : 72);
+            const currentW = parseFloat(weightInput.value) || (unit === 'in' ? 78 : 172);
+
+            measurementUnit = unit;
+
+            const cmBtn = document.getElementById('unit-cm-btn');
+            const inBtn = document.getElementById('unit-in-btn');
+
+            if (unit === 'cm') {
+                cmBtn.classList.add('bg-charcoal', 'text-alabaster', 'font-medium');
+                cmBtn.classList.remove('text-charcoal', 'hover:bg-ivory');
+                inBtn.classList.remove('bg-charcoal', 'text-alabaster', 'font-medium');
+                inBtn.classList.add('text-charcoal', 'hover:bg-ivory');
+
+                document.getElementById('fit-height-label').textContent = 'Height (cm)';
+                document.getElementById('fit-weight-label').textContent = 'Weight (kg)';
+                document.getElementById('table-unit-indicator').textContent = 'Measurements in Centimeters (CM)';
+
+                heightInput.min = 150;
+                heightInput.max = 215;
+                heightInput.value = Math.round(currentH * 2.54);
+
+                weightInput.min = 45;
+                weightInput.max = 150;
+                weightInput.value = Math.round(currentW * 0.453592);
+            } else {
+                inBtn.classList.add('bg-charcoal', 'text-alabaster', 'font-medium');
+                inBtn.classList.remove('text-charcoal', 'hover:bg-ivory');
+                cmBtn.classList.remove('bg-charcoal', 'text-alabaster', 'font-medium');
+                cmBtn.classList.add('text-charcoal', 'hover:bg-ivory');
+
+                document.getElementById('fit-height-label').textContent = 'Height (in)';
+                document.getElementById('fit-weight-label').textContent = 'Weight (lbs)';
+                document.getElementById('table-unit-indicator').textContent = 'Measurements in Inches (IN)';
+
+                heightInput.min = 59;
+                heightInput.max = 85;
+                heightInput.value = Math.round(currentH / 2.54);
+
+                weightInput.min = 100;
+                weightInput.max = 330;
+                weightInput.value = Math.round(currentW / 0.453592);
+            }
+
+            calculateRecommendedSize();
+            renderSizeConversionTable();
+        }
+
+        function calculateRecommendedSize() {
+            const rawHeight = parseFloat(document.getElementById('fit-height').value);
+            const rawWeight = parseFloat(document.getElementById('fit-weight').value);
+            const drape = document.getElementById('fit-drape').value;
+
+            const heightCm = measurementUnit === 'cm' ? (rawHeight || 182) : (rawHeight || 72) * 2.54;
+            const weightKg = measurementUnit === 'cm' ? (rawWeight || 78) : (rawWeight || 172) * 0.453592;
+
+            // Sartorial sizing index combining chest/shoulder mass and height
+            let sizeIndex = 1; // Default M / 48
+            if (weightKg < 68 && heightCm < 177) {
+                sizeIndex = 0; // S / 46
+            } else if (weightKg < 80 && heightCm <= 185) {
+                sizeIndex = 1; // M / 48
+            } else if (weightKg < 91 && heightCm <= 191) {
+                sizeIndex = 2; // L / 50
+            } else if (weightKg < 103) {
+                sizeIndex = 3; // XL / 52
+            } else {
+                sizeIndex = 4; // XXL / 54
+            }
+
+            if (drape === 'relaxed' && sizeIndex < 4) {
+                sizeIndex += 1;
+            }
+
+            const chosen = SIZE_CHART[sizeIndex];
+            recommendedJoinedSize = chosen.joined;
+
+            document.getElementById('recommender-result-size').textContent = chosen.joined;
+            document.getElementById('apply-size-btn-label').textContent = chosen.joined;
+            document.getElementById('recommender-result-note').textContent =
+                drape === 'relaxed'
+                    ? `Relaxed architectural drape (${chosen.chestCm} / ${chosen.chestIn} chest)`
+                    : `Tailored Neapolitan shoulder (${chosen.chestCm} / ${chosen.chestIn} chest)`;
+
+            renderSizeConversionTable();
+        }
+
+        function renderSizeConversionTable() {
+            const tbody = document.getElementById('size-conversion-tbody');
+            tbody.innerHTML = SIZE_CHART.map(row => {
+                const isHighlighted = recommendedJoinedSize === row.joined;
+                const chest = measurementUnit === 'cm' ? row.chestCm : row.chestIn;
+                const waist = measurementUnit === 'cm' ? row.waistCm : row.waistIn;
+                const shoulder = measurementUnit === 'cm' ? row.shoulderCm : row.shoulderIn;
+
+                return `
+                    <tr class="${isHighlighted ? 'bg-charcoal text-alabaster font-medium' : 'bg-alabaster text-charcoal hover:bg-ivory/70'} transition-colors">
+                        <td class="py-3.5 px-4 font-serif text-base">
+                            ${row.joined}
+                            ${isHighlighted ? '<span class="ml-2 text-[9px] uppercase tracking-[0.16em] px-1.5 py-0.5 bg-alabaster text-charcoal">Match</span>' : ''}
+                        </td>
+                        <td class="py-3.5 px-4">${row.intl}</td>
+                        <td class="py-3.5 px-4">${row.it}</td>
+                        <td class="py-3.5 px-4">${row.ukUs}</td>
+                        <td class="py-3.5 px-4">${chest}</td>
+                        <td class="py-3.5 px-4">${waist}</td>
+                        <td class="py-3.5 px-4">${shoulder}</td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        function applyRecommendedSizeToCatalog() {
+            if (!recommendedJoinedSize) calculateRecommendedSize();
+
+            PRODUCTS.forEach(p => {
+                if (p.sizes.includes(recommendedJoinedSize)) {
+                    productSelectedSizes[p.id] = recommendedJoinedSize;
+                }
+            });
+
+            if (activeModalProduct && activeModalProduct.sizes.includes(recommendedJoinedSize)) {
+                selectedSize = recommendedJoinedSize;
+                renderModalSizes();
+            }
+
+            const badge = document.getElementById('recommended-size-badge');
+            document.getElementById('recommended-size-badge-text').textContent = recommendedJoinedSize;
+            badge.classList.remove('hidden');
+            badge.classList.add('inline-flex');
+
+            renderProductGrid();
+            closeSizeGuide();
+            showToast(`Joined size ${recommendedJoinedSize} applied across the AW26 catalog`);
+        }
+
+        function clearRecommendedSize() {
+            recommendedJoinedSize = null;
+            const badge = document.getElementById('recommended-size-badge');
+            badge.classList.add('hidden');
+            badge.classList.remove('inline-flex');
+            renderProductGrid();
+            if (activeModalProduct) renderModalSizes();
+        }
+
+        // ==========================================
+        // 6. SLIDE-OUT SHOPPING BAG DRAWER
+        // ==========================================
+        function openBag() {
+            document.getElementById('bag-overlay').classList.remove('hidden');
+            document.getElementById('bag-drawer').classList.remove('translate-x-full');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        function closeBag() {
+            document.getElementById('bag-overlay').classList.add('hidden');
+            document.getElementById('bag-drawer').classList.add('translate-x-full');
+            document.body.classList.remove('overflow-hidden');
+        }
+
+        function changeBagItemSize(index, newSize) {
+            const targetItem = bag[index];
+            if (!targetItem || targetItem.size === newSize) return;
+
+            // Merge quantities if another bag line already has the same product + newSize
+            const duplicateIndex = bag.findIndex(
+                (item, idx) => idx !== index && item.productId === targetItem.productId && item.size === newSize
+            );
+
+            if (duplicateIndex !== -1) {
+                bag[duplicateIndex].quantity += targetItem.quantity;
+                bag.splice(index, 1);
+            } else {
+                targetItem.size = newSize;
+            }
+
+            updateBagUI();
+            showToast(`Updated size to ${newSize}`);
+        }
+
+        function changeQuantity(index, delta) {
+            bag[index].quantity += delta;
+            if (bag[index].quantity <= 0) {
+                bag.splice(index, 1);
+            }
+            updateBagUI();
+        }
+
+        function removeBagItem(index) {
+            bag.splice(index, 1);
+            updateBagUI();
+        }
+
+        function updateBagUI() {
+            const totalItems = bag.reduce((sum, item) => sum + item.quantity, 0);
+            const subtotal = bag.reduce((sum, item) => {
+                const product = PRODUCTS.find(p => p.id === item.productId);
+                return sum + (product ? product.price * item.quantity : 0);
+            }, 0);
+
+            document.getElementById('header-bag-count').textContent = totalItems;
+            document.getElementById('bag-drawer-count').textContent =
+                `${totalItems} ${totalItems === 1 ? 'Item' : 'Items'}`;
+            document.getElementById('bag-subtotal').textContent = `$${subtotal.toLocaleString()}`;
+
+            // Update Complimentary Express Shipping Progress Bar ($250 threshold)
+            const progressPct = Math.min(100, Math.round((subtotal / FREE_SHIPPING_THRESHOLD) * 100));
+            document.getElementById('shipping-progress-bar').style.width = `${progressPct}%`;
+
+            const shippingStatusText = document.getElementById('shipping-status-text');
+            const shippingStatusBadge = document.getElementById('shipping-status-badge');
+            const bagShippingCost = document.getElementById('bag-shipping-cost');
+
+            if (subtotal >= FREE_SHIPPING_THRESHOLD) {
+                shippingStatusText.textContent = 'Complimentary express shipping unlocked';
+                shippingStatusBadge.textContent = 'Included';
+                bagShippingCost.textContent = 'Complimentary';
+            } else {
+                const remaining = FREE_SHIPPING_THRESHOLD - subtotal;
+                shippingStatusText.textContent = `Add $${remaining} for complimentary express shipping`;
+                shippingStatusBadge.textContent = `${progressPct}%`;
+                bagShippingCost.textContent = subtotal === 0 ? '—' : '$25';
+            }
+
+            const checkoutBtn = document.getElementById('checkout-btn');
+            checkoutBtn.disabled = bag.length === 0;
+
+            const container = document.getElementById('bag-items-container');
+            if (bag.length === 0) {
+                container.innerHTML = `
+                    <div class="h-full flex flex-col items-center justify-center text-center py-16 space-y-4">
+                        <p class="font-serif italic text-2xl text-stone">Your MAN LOLY bag is empty.</p>
+                        <p class="text-xs text-stone max-w-xs leading-relaxed">
+                            Explore the AW26 Menswear Archive to select architectural outerwear and Italian essentials.
+                        </p>
+                        <button onclick="closeBag()" class="mt-2 px-6 py-3 border border-charcoal text-xs uppercase tracking-[0.2em] text-charcoal hover:bg-charcoal hover:text-alabaster transition-colors">
+                            Explore Collection
+                        </button>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = bag.map((item, idx) => {
+                const product = PRODUCTS.find(p => p.id === item.productId);
+                const sizeOptions = product.sizes.map(s => `
+                    <option value="${s}" ${s === item.size ? 'selected' : ''}>${s}</option>
+                `).join('');
+
+                return `
+                    <div class="py-5 first:pt-0 flex gap-4">
+                        <img
+                            src="${product.image}"
+                            alt="${product.name}"
+                            onerror="this.src='https://placehold.co/200x260/E5E2DC/121212?text=MAN+LOLY'"
+                            class="w-20 h-28 object-cover border border-hairline bg-ivory shrink-0"
+                        >
+                        <div class="flex-1 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-start justify-between gap-2">
+                                    <h4 class="font-serif text-lg text-charcoal leading-tight">${product.name}</h4>
+                                    <button onclick="removeBagItem(${idx})" aria-label="Remove item" class="text-stone hover:text-charcoal text-xs p-1">
+                                        <i class="fa-solid fa-xmark"></i>
+                                    </button>
+                                </div>
+                                <!-- Inline Joined Size Selector Dropdown -->
+                                <div class="mt-2 flex items-center gap-2">
+                                    <label for="bag-size-${idx}" class="text-[10px] uppercase tracking-[0.16em] text-stone">Size</label>
+                                    <select
+                                        id="bag-size-${idx}"
+                                        onchange="changeBagItemSize(${idx}, this.value)"
+                                        class="px-2.5 py-1 bg-ivory border border-hairline text-[11px] uppercase tracking-[0.14em] text-charcoal focus:outline-none focus:border-charcoal cursor-pointer"
+                                    >
+                                        ${sizeOptions}
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center justify-between pt-3">
+                                <!-- Quantity Stepper -->
+                                <div class="inline-flex items-center border border-hairline">
+                                    <button onclick="changeQuantity(${idx}, -1)" aria-label="Decrease quantity" class="w-8 h-8 flex items-center justify-center text-xs text-charcoal hover:bg-ivory transition-colors">
+                                        &minus;
+                                    </button>
+                                    <span class="w-8 text-center text-xs font-medium text-charcoal">${item.quantity}</span>
+                                    <button onclick="changeQuantity(${idx}, 1)" aria-label="Increase quantity" class="w-8 h-8 flex items-center justify-center text-xs text-charcoal hover:bg-ivory transition-colors">
+                                        +
+                                    </button>
+                                </div>
+
+                                <span class="text-sm text-charcoal">
+                                    $${(product.price * item.quantity).toLocaleString()}
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function handleCheckout() {
+            if (bag.length === 0) return;
+            bag = [];
+            updateBagUI();
+            closeBag();
+            showToast('Order registered — MAN LOLY private concierge confirmation sent');
+        }
+
+        // ==========================================
+        // 7. NEWSLETTER, MOBILE MENU & UTILITIES
+        // ==========================================
+        function handleNewsletterSubmit(event) {
+            event.preventDefault();
+            document.getElementById('newsletter-form').classList.add('hidden');
+            document.getElementById('newsletter-confirmation').classList.remove('hidden');
+            showToast('Subscribed to the MAN LOLY Private Register');
+        }
+
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileNav = document.getElementById('mobile-nav');
+        const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileNav.classList.contains('hidden');
+            mobileNav.classList.toggle('hidden');
+            mobileMenuIcon.className = isHidden ? 'fa-solid fa-xmark text-base' : 'fa-solid fa-bars text-base';
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileNav.classList.add('hidden');
+                mobileMenuIcon.className = 'fa-solid fa-bars text-base';
+            });
+        });
+
+        document.getElementById('quickview-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'quickview-modal') closeQuickView();
+        });
+
+        document.getElementById('sizeguide-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'sizeguide-modal') closeSizeGuide();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeQuickView();
+                closeSizeGuide();
+                closeBag();
+            }
+        });
+
+        let toastTimer = null;
+        function showToast(message) {
+            const toast = document.getElementById('editorial-toast');
+            document.getElementById('editorial-toast-msg').textContent = message;
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3200);
+        }
+
+        // Initialize Page
+        renderProductGrid();
+        updateBagUI();
+        renderSizeConversionTable();
+    </script>
+</body>
+</html>
